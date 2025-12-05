@@ -60,7 +60,7 @@ fastapi-role-backend/
 
 ---
 
-# 🛠 **Tech Stack**
+# **Tech Stack**
 
 * **FastAPI** – API framework
 * **SQLAlchemy** – ORM
@@ -73,27 +73,27 @@ fastapi-role-backend/
 
 # **Installation**
 
-### 1️⃣ Clone the repository
+### 1 Clone the repository
 
 ```bash
 git clone https://github.com/<your-username>/fastapi-role-backend.git
 cd fastapi-role-backend
 ```
 
-### 2️⃣ Create virtual environment
+### 2 Create virtual environment
 
 ```bash
 python -m venv venv
 .\venv\Scripts\activate
 ```
 
-### 3️⃣ Install dependencies
+### 3 Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4️⃣ Configure database
+### 4 Configure database
 
 Update your PostgreSQL connection in `app/database.py`:
 
@@ -101,7 +101,7 @@ Update your PostgreSQL connection in `app/database.py`:
 DATABASE_URL = "postgresql://postgres:<password>@localhost:5432/rolesdb"
 ```
 
-### 5️⃣ Create tables
+### 5 Create tables
 
 Tables auto-create on first startup via:
 
@@ -111,7 +111,7 @@ Base.metadata.create_all(bind=engine)
 
 ---
 
-# ▶️ **Run Server**
+# 6 **Run Server**
 
 ```bash
 uvicorn app.main:app --reload
